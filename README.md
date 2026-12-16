@@ -4,7 +4,7 @@ Companies don't need AI. They need better processes, lower costs or more revenue
 
 I build value-driven AI systems and measure whether they deliver. The method stays the same: design, deploy, measure, improve. The tools change: forecasting, recommender systems, AI agents, graph engineering.
 
-CTO at AURA. Before that, Product Owner and Lead AI Architect at Mercedes-Benz.
+CTO at AURA, and Product Owner and Lead AI Architect at Mercedes-Benz.
 
 ### Results
 
