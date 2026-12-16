@@ -1,44 +1,34 @@
-# Hi there, I'm John Torres! 👋  
+## John Torres
 
-🚀 **Passionate Data Enthusiast | ML Practitioner | Automation Advocate**  
+Companies don't need AI. They need better processes, lower costs or more revenue.
 
-I thrive on solving complex problems through innovative machine learning solutions and automation. With a keen interest in AI, time series forecasting, and algorithmic trading, I enjoy building tools that make data-driven decision-making seamless and scalable.
+I build value-driven AI systems and measure whether they deliver. The method stays the same: design, deploy, measure, improve. The tools change: forecasting, recommender systems, AI agents, graph engineering.
 
-## 🔍 **What I’m Working On**  
+CTO at AURA. Before that, Product Owner and Lead AI Architect at Mercedes-Benz.
 
-- **Advanced Data Analytics Agent**: Developed a sophisticated agent for natural language SQL database interaction with voice capabilities [Data-Visualization-Agent](https://github.com/john2408/AdvancedDatavisualisationAgent)
-- **RAG and AI Agents**: Building RAG system with OpenAI and Ollama. As well as leveraging the use of AI Agents to create a small stock forecast Agent [Stock-Forecast-AI-Agent](https://github.com/john2408/stock_forecast_ai_agent)
-- **Machine Learning Development**: Dockerized Jupyter-based environments for reproducible ML workflows ([ML_dev_container](https://github.com/john2408/ML_dev_container)).  
-- **Time Series Forecasting**: Leveraging advanced algorithms and wavelet transformations ([Timeseries_Wavelet](https://github.com/john2408/Timeseries_Wavelet)).  
-- **AI for Automated Trading**: Tensor-driven cryptocurrency trading strategies ([TensorTrader-System](https://github.com/john2408/tensortrader-system)).  
-- **Azure ML Integration**: Custom Docker images for scalable machine learning ([Azure_ML_Training_Job](https://github.com/john2408/Azure_ML_Training_Job)).
-  
-## 📚 **Publications**
-### 🔹 [Inbound Logistics Forecasting System](https://www.mdpi.com/2673-4591/39/1/75)
-- I have authored a paper on **Forecasting System for Inbound Logistics Forecasting**, focusing on predictive models and their application in real-world scenarios. You can read the full paper [here](https://www.mdpi.com/2673-4591/39/1/75).
+### Results
 
+- **Process:** at AURA, AI answers calls, emails and chats for more than 200 hotels.
+- **Cost:** logistics forecasting at Mercedes-Benz saved more than €10 million.
+- **Revenue:** recommender systems at Mercedes-Benz delivered over 30% higher sales than traditional campaigns.
 
-## 🐳 **Dockerized Solutions**  
+### What I'm building in the open
 
-Explore my Dockerized ML and automation solutions on [Docker Hub](https://hub.docker.com/u/johntorrestensor):  
-- 🔹 Ready-to-use environments for AI/ML workflows  
-- 🔹 Scalable solutions for cloud and local deployments  
+- [**metaengineer-graph**](https://github.com/john2408/metaengineer-graph): plan work as a graph, let agents implement and independently review each step, and keep the decisions with humans at explicit quality gates. Every step leaves evidence you can check. I use it as an open-source method for workshops.
+- [**inbound_logistics_forecasting**](https://github.com/john2408/inbound_logistics_forecasting): the forecasting system from my paper, rebuilt in Python, with a benchmark of statistical, machine learning, deep learning and LLM forecasting models.
 
-## 📊 **My Skill Set**  
+### Writing
 
-- **Programming Languages**: Python, JavaScript  
-- **Technologies**: Azure ML, TensorFlow, PySpark, Docker, Pytorch 
-- **Focus Areas**: AI, Financial Forecasting, DevOps, Trading Systems  
-- **Development Tools**: VSCode, GitHub Actions, CI/CD Pipelines  
+- [The Model Wasn't the Breakthrough. The Graph Was.](https://johntorres.tech/articles/graph-engineering/)
+- [Two Models Agreed. Both Were Wrong: An Agentic-Graph Driven Migration](https://johntorres.tech/articles/two-models-agreed/)
+- [A Knowledge Graph Knows What Exists. An Architecture Graph Knows How to Move.](https://johntorres.tech/articles/architecture-graph-engineering/)
+- [Don't Push the Team. Pull With It.](https://johntorres.tech/articles/pull-with-the-team/)
+- Paper: [Forecasting System for Inbound Logistics Material Flows at an International Automotive Company](https://doi.org/10.3390/engproc2023039075). Forecast error below 10% for 86% of connections, four months ahead.
 
-## 🌟 **Achievements**  
+### Background
 
-- Built open-source solutions adopted in trading and automation.  
-- Published Dockerized tools optimized for ML workflows and reproducibility.  
-- Contributed to practical AI solutions for time series forecasting and strategy automation.  
+Industrial engineer from Colombia. DAAD scholar with a master's in data science and AI.
 
-## 📫 **Let’s Connect!**  
+### Contact
 
-- 🔗 [LinkedIn](https://de.linkedin.com/in/john-torres-data-science)  
-- 🌐 Explore more of my work on [GitHub](https://github.com/john2408).  
-- 🐳 [Docker Hub](https://hub.docker.com/u/johntorrestensor)
+[johntorres.tech](https://johntorres.tech) · [LinkedIn](https://www.linkedin.com/in/john-torres-tech/)
